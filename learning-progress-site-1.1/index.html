@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>学习进度网站 1.1</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main>
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-panel">
+          <span class="eyebrow">AI PM Growth Portfolio</span>
+          <h1 id="page-title">学习进度网站 1.1</h1>
+          <p id="positioning"></p>
+          <div class="hero-meta">
+            <span>更新：<b id="updated-at"></b></span>
+            <span>方向：AI 产品经理</span>
+            <span>原则：质量优先</span>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img id="hero-image" alt="AI 学习成长视觉" />
+        </div>
+      </section>
+
+      <section class="focus-band">
+        <div>
+          <span class="eyebrow">Current Focus</span>
+          <h2>从学习资料，升级为能力档案</h2>
+        </div>
+        <p id="current-focus"></p>
+      </section>
+
+      <section class="stats" id="stats" aria-label="关键指标"></section>
+
+      <section class="section-grid">
+        <div class="section-heading sticky-heading">
+          <span class="eyebrow">Learning Tracks</span>
+          <h2>可扩展学习路线</h2>
+          <p>后续继续学习 AI 产品经理内容时，只需要追加阶段和知识卡，不需要重做页面。</p>
+        </div>
+        <div class="tracks" id="tracks"></div>
+      </section>
+
+      <section>
+        <div class="section-heading wide-heading">
+          <span class="eyebrow">Quality Knowledge</span>
+          <h2>高质量知识沉淀</h2>
+          <p>每个知识点都按“内容质量、产品经理价值、证据材料、下一步深化”筛选，不把低价值资料堆上首页。</p>
+        </div>
+        <div class="knowledge-grid" id="quality-knowledge"></div>
+      </section>
+
+      <section class="section-grid">
+        <div class="section-heading sticky-heading">
+          <span class="eyebrow">AI PM Capability</span>
+          <h2>能力地图</h2>
+          <p>这部分用于求职表达：它说明你不只是学概念，而是在把概念转成产品判断能力。</p>
+        </div>
+        <div class="capability-grid" id="capabilities"></div>
+      </section>
+
+      <section class="evidence-section">
+        <div class="section-heading">
+          <span class="eyebrow">Evidence</span>
+          <h2>原始材料只作为证据</h2>
+          <p>PDF、PPT 和图片用于证明学习过程，不直接替代高质量知识沉淀。</p>
+        </div>
+        <div class="evidence-layout">
+          <img class="preview" id="evidence-preview" alt="AI 小白课件总览" />
+          <div class="source-list" id="source-materials"></div>
+        </div>
+        <div class="evidence-grid" id="evidence"></div>
+      </section>
+
+      <section>
+        <div class="section-heading wide-heading">
+          <span class="eyebrow">Future Slots</span>
+          <h2>后续学习扩展位</h2>
+          <p>这些模块会承接你后续的 AI 产品经理学习，并逐步形成作品集内容。</p>
+        </div>
+        <div class="future-grid" id="future-slots"></div>
+      </section>
+    </main>
+    <script type="module" src="./app.mjs"></script>
+  </body>
+</html>

@@ -1,0 +1,27 @@
+task mode: create
+primary deck-profile: engineering-platform
+secondary profile gates: beginner education, image-led technology storytelling
+selected visual system: 方案 C｜量子紫蓝故事线
+version: 1.1
+required proof objects:
+- image-led cover explaining AI as learning patterns from examples
+- traditional rules vs fuzzy real-world contrast
+- machine learning as examples -> patterns -> new judgment
+- neuron scoring machine visual
+- feature weight numeric example
+- bias as starting point/default tendency
+- formula recap
+- neural network layer diagram
+- training-by-correction visual
+- learning-method comparison
+- large-model concept hierarchy
+- strengths/limits boundary slide
+- final roadmap recap
+asset requirements:
+- Use generated image assets for key visuals rather than simplistic drawn illustrations.
+- Keep all factual labels as editable PowerPoint text, not embedded inside generated images.
+QA gates:
+- Every slide must be understandable by AI beginners.
+- Text inside cards must not overflow.
+- Generated images must not contain required factual text.
+- Visual system must remain quantum purple-blue and refined across all slides.

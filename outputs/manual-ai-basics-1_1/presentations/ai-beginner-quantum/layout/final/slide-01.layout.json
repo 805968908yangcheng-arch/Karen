@@ -1,0 +1,435 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/ckgdpa",
+    "id": "ckgdpa",
+    "slide": 1,
+    "layoutId": "2557ecaa-6372-47c8-b7e1-e2d1a0fc5966",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "4c018087-800f-4250-afb6-c1f8bfdf2c2e",
+    "masterLayoutName": "Master",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "Microsoft YaHei"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "2557ecaa-6372-47c8-b7e1-e2d1a0fc5966",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "4c018087-800f-4250-afb6-c1f8bfdf2c2e",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "4c018087-800f-4250-afb6-c1f8bfdf2c2e",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "image",
+      "scope": "slide",
+      "aid": "im/9gr2p8nq",
+      "id": "1",
+      "bbox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "contentType": "image/png",
+      "imageFit": "cover",
+      "asset": {
+        "assetId": "b9523e61-ac15-4b27-9b8e-03d185cd3ee5",
+        "contentType": "image/png",
+        "byteLength": 1936345
+      }
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ji5snelo",
+      "id": "2",
+      "bbox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(5, 8, 22, 0.6)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/uxc3ylc7",
+      "id": "3",
+      "bbox": [
+        0,
+        0,
+        700,
+        720
+      ],
+      "geometry": "rect",
+      "fillColor": "rgba(7, 11, 34, 0.85098)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1cfa9w3m",
+      "id": "4",
+      "bbox": [
+        72,
+        92,
+        560,
+        150
+      ],
+      "geometry": "rect",
+      "text": "AI 是怎么\n学会东西的？",
+      "textPreview": "AI 是怎么 | 学会东西的？",
+      "resolvedFontSize": 49,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 49,
+        "typeface": "Microsoft YaHei",
+        "color": "#F8FAFF",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "AI 是怎么"
+          },
+          {
+            "index": 2,
+            "text": "学会东西的？"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "AI 是怎么",
+          "resolvedTextStyle": {
+            "fontSize": 49,
+            "typeface": "Microsoft YaHei",
+            "color": "#F8FAFF",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "AI 是怎么",
+              "fontSize": 49,
+              "typeface": "Microsoft YaHei",
+              "color": "#F8FAFF",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        },
+        {
+          "index": 2,
+          "text": "学会东西的？",
+          "resolvedTextStyle": {
+            "fontSize": 49,
+            "typeface": "Microsoft YaHei",
+            "color": "#F8FAFF",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "学会东西的？",
+              "fontSize": 49,
+              "typeface": "Microsoft YaHei",
+              "color": "#F8FAFF",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/crmhk3q5",
+      "id": "5",
+      "bbox": [
+        78,
+        270,
+        560,
+        34
+      ],
+      "geometry": "rect",
+      "text": "讲给 AI 小白、普通人和小学生也能听懂",
+      "textPreview": "讲给 AI 小白、普通人和小学生也能听懂",
+      "resolvedFontSize": 22,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 22,
+        "typeface": "Microsoft YaHei",
+        "color": "#8AF6FF",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "讲给 AI 小白、普通人和小学生也能听懂"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "讲给 AI 小白、普通人和小学生也能听懂",
+          "resolvedTextStyle": {
+            "fontSize": 22,
+            "typeface": "Microsoft YaHei",
+            "color": "#8AF6FF",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "讲给 AI 小白、普通人和小学生也能听懂",
+              "fontSize": 22,
+              "typeface": "Microsoft YaHei",
+              "color": "#8AF6FF"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/j6tovaho",
+      "id": "6",
+      "bbox": [
+        80,
+        430,
+        520,
+        92
+      ],
+      "geometry": "rect",
+      "text": "核心记忆：AI 不是魔法，它是从很多例子里学规律，再用规律帮我们判断、生成和执行任务。",
+      "textPreview": "核心记忆：AI 不是魔法，它是从很多例子里学规律，再用规律帮我们判断、生成和执行任务。",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 24,
+        "typeface": "Microsoft YaHei",
+        "color": "#F8FAFF",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "核心记忆：AI"
+          },
+          {
+            "index": 2,
+            "text": "不是魔法，它是从很多例子里学规律，再用规律"
+          },
+          {
+            "index": 3,
+            "text": "帮我们判断、生成和执行任务。"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "核心记忆：AI 不是魔法，它是从很多例子里学规律，再用规律帮我们判断、生成和执行任务。",
+          "resolvedTextStyle": {
+            "fontSize": 24,
+            "typeface": "Microsoft YaHei",
+            "color": "#F8FAFF",
+            "bold": true,
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "核心记忆：AI 不是魔法，它是从很多例子里学规律，再用规律帮我们判断、生成和执行任务。",
+              "fontSize": 24,
+              "typeface": "Microsoft YaHei",
+              "color": "#F8FAFF",
+              "bold": true
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ulwval87",
+      "id": "7",
+      "bbox": [
+        80,
+        535,
+        355,
+        2
+      ],
+      "geometry": "rect",
+      "fillColor": "#13D9FF",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/18jqh0fe",
+      "id": "8",
+      "bbox": [
+        82,
+        562,
+        360,
+        28
+      ],
+      "geometry": "rect",
+      "text": "AI 小白认知课件 1.1",
+      "textPreview": "AI 小白认知课件 1.1",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 18,
+        "typeface": "Microsoft YaHei",
+        "color": "#AAB4D5",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "AI 小白认知课件 1.1"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "AI 小白认知课件 1.1",
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "typeface": "Microsoft YaHei",
+            "color": "#AAB4D5",
+            "alignment": "left"
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "AI 小白认知课件 1.1",
+              "fontSize": 18,
+              "typeface": "Microsoft YaHei",
+              "color": "#AAB4D5"
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    }
+  ],
+  "composeRuns": []
+}
